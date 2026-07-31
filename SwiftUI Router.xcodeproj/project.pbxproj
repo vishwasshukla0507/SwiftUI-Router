@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3AA11C07301CDF8200D08D99 /* Router in Frameworks */ = {isa = PBXBuildFile; productRef = 3AA11C06301CDF8200D08D99 /* Router */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3AA11BE1301CDE2B00D08D99 /* SwiftUI Router.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SwiftUI Router.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AA11C07301CDF8200D08D99 /* Router in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = "SwiftUI Router";
 			packageProductDependencies = (
+				3AA11C06301CDF8200D08D99 /* Router */,
 			);
 			productName = "SwiftUI Router";
 			productReference = 3AA11BE1301CDE2B00D08D99 /* SwiftUI Router.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 3AA11BD8301CDE2B00D08D99;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3AA11C05301CDF8200D08D99 /* XCRemoteSwiftPackageReference "Router" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3AA11BE2301CDE2B00D08D99 /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3AA11C05301CDF8200D08D99 /* XCRemoteSwiftPackageReference "Router" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vishwasshukla0507/Router";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3AA11C06301CDF8200D08D99 /* Router */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3AA11C05301CDF8200D08D99 /* XCRemoteSwiftPackageReference "Router" */;
+			productName = Router;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3AA11BD9301CDE2B00D08D99 /* Project object */;
 }
